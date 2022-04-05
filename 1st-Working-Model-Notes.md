@@ -12,3 +12,4 @@ Validation error: <br>
 ![image](https://user-images.githubusercontent.com/68039602/161847202-1f1de20e-1c23-48b8-9d63-9a268dddc2a4.png) <br>
 Evaluating the model on larger dataset: <br>
 ![image](https://user-images.githubusercontent.com/68039602/161847603-3eec26c3-bb68-4518-a8f8-de6dff3794e0.png) <br>
+Preprocessing runs through dataset and finds sequences with time difference of 5 seconds (uniform timestep is needed for RNN to learn). Any sequence less than length 5 is ignored, and any sequences greated than length 5 is split into overlapping sequences of length 5. 
